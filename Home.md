@@ -20,5 +20,4 @@
 <ul> Launch Page example ![Launch](https://i.imgur.com/8g8EEWh.png) </br>
 Search Page example ![Home](https://i.imgur.com/BmLmOXZ.png) </ul>
 
-
-
+<ul> 4.1 First, we are going to focus on the design part. Then, we are going to start implementing and coding it. We are going to start with the basic/main app functions; Test it and make sure it works properly, then step by step add features to the app.</ul>
