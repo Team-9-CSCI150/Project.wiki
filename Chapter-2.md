@@ -1,3 +1,9 @@
 <h1> 2. Overall Description </h2>
 
 <p> This section will be a general description of our software, such as some of the functionalities that we think are necessary, how we plan on designing the backend of our software, and some of the constraints of our software.</p>
+
+<br><br><br>
+
+<h2> 2.1 Product Perspective </h2>
+
+<p> We plan on having our software of two parts. The first part of our project will be the backend of the software that will scrub through the web to try and find the best prices for groceries in the user's area. Our software will have to keep a database of the prices for stores' products in specific areas. The second part of our software will be the mobile application which will have to communicate with the database that we have set up and pull relevant information when the user searches for a product. </p>
