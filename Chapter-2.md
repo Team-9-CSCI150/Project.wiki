@@ -11,4 +11,29 @@
 <br><br><br>
 
 <h2> 2.2 Product Functions </h2>
-<p>  </p>
+<p> </p>
+
+<br><br><br>
+
+<h2> 2.3 User Characteristics </h2>
+
+<p> </p>
+
+<br><br><br>
+
+<h2> 2.4 Constraints </h2>
+
+<p> <p>
+
+<br><br><br>
+
+<h2> 2.5 Assumptions and Dependencies </h2>
+
+<p> </p>
+
+<br><br><br>
+
+<h2> 2.6 Apportioning of Requirements </h2>
+
+<p> </p>
+
