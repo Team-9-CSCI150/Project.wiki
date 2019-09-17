@@ -17,19 +17,19 @@
 
 <h2> 2.3 User Characteristics </h2>
 
-<p> The users that will be using our application are financially responsible consumers who want to be able to search for prices from multiple grocery stores before going out to their grocery shopping. </p>
+<p> The users that will be using our application are financially responsible consumers who want to be able to search for prices from multiple grocery stores before going out to their grocery shopping. We want the information of the prices of the products to be from the web, so all of the information would already be accessible to the user, hence avoiding having to go the stores to ask for a price list of some of their items and not having the stores interact with the application. </p>
 
 <br><br><br>
 
 <h2> 2.4 Constraints </h2>
 
-<p> <p>
+<p> Some of the constraints for our software is that we won't be able to access every price of every store near the location of the user. Not all stores will have a price listing available online so we will only be able to display the prices that we are able to find online, there are a couple of grocery stores that have price listings online. </p>
 
 <br><br><br>
 
 <h2> 2.5 Assumptions and Dependencies </h2>
 
-<p> </p>
+<p> An assumption that has to be made is that the user lives near one of the bigger grocery stores that are consistent with posting their prices online. The software is heavily dependent on the prices of bigger stores online.  </p>
 
 <br><br><br>
 
