@@ -35,5 +35,5 @@
 
 <h2> 2.6 Apportioning of Requirements </h2>
 
-<p> </p>
+<p> In case of a delay in the software development some of the requirements that can be delayed until the next version is the display of whether or not an item is in stock at a grocery store and the user's ability to switch from list-view to map-view in the application. </p>
 
