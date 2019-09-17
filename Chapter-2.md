@@ -7,3 +7,8 @@
 <h2> 2.1 Product Perspective </h2>
 
 <p> We plan on having our software of two parts. The first part of our project will be the backend of the software that will scrub through the web to try and find the best prices for groceries in the user's area. Our software will have to keep a database of the prices for stores' products in specific areas. The second part of our software will be the mobile application which will have to communicate with the database that we have set up and pull relevant information when the user searches for a product. </p>
+
+<br><br><br>
+
+<h2> 2.2 Product Functions </h2>
+<p>  </p>
