@@ -1,7 +1,6 @@
 # Welcome to the CSCI 150 Project Wiki!
 ## Specific Requirements Specification 
-1.1 Interfaces <br/>
-1.1.1 User Interfaces <br/>
-1.1.2 Hardware Interfaces <br/>
-1.1.3 Software Interfaces <br/>
+3.1 User Interface </br>
+<p> The app will be named Aisles (subject to change) and will be for iOS devices. Once opened the user will be presented with the apps launch page. ![Menu Page](https://imgur.com/BmLmOXZ)</p>
+3.1.1 User Experience </br>
 ## 1.2 Functional Requirements
