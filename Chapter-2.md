@@ -11,13 +11,13 @@
 <br><br><br>
 
 <h2> 2.2 Product Functions </h2>
-<p> </p>
+<p> The mobile application will let the user compare local prices of groceries based on their location.The user will search for an item and the application will display every result it can find related to the item along with the price and the location of the store that is selling the item. </p>
 
 <br><br><br>
 
 <h2> 2.3 User Characteristics </h2>
 
-<p> </p>
+<p> The users that will be using our application are financially responsible consumers who want to be able to search for prices from multiple grocery stores before going out to their grocery shopping. </p>
 
 <br><br><br>
 
