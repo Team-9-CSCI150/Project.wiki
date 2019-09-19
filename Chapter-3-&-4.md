@@ -16,10 +16,13 @@
 <ul> 3.2.4 Upon searching, the application will display the relevant results in a list-view format. The user will be able to apply filters such as by price, distance from user's location, brand and preferred store. </ul>
 <ul> <ul> 3.2.4.1 The item will also display if the current item is in stock. As well as if it has a current deal going on. </ul> </ul>
 <ul> 3.2.5 The application will also allow the user to switch from list-view to map-view. This will display the results in a map with a pin to indicate store location. </ul>
-<ul> 3.2.6 The user will be allowed to return to the previous screen at all times. </ul> 
+<ul> 3.2.6 The user will be allowed to return to the previous screen at all times. </ul> </br>
+
+Wireframe: 
 <ul> Launch Page example ![Launch](https://i.imgur.com/8g8EEWh.png) </br>
 Search Page example ![Home](https://i.imgur.com/BmLmOXZ.png) </ul>
 Lucid Chart (https://www.lucidchart.com/documents/view/fdf886b3-734e-402f-9974-709ecbcb7ed1/vEzpy~vmMitj)
+</br>
 
 4.1 Prioritizing<br>
 <p>First, we are going to focus on the design part. Then, we are going to start implementing and coding it. We are going to start with the basic/main app functions; Test it and make sure it works properly, then step by step add features to the app.</p>
