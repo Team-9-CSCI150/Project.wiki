@@ -1,24 +1,4 @@
 # Welcome to the CSCI 150 Project Wiki!
 ## Specific Requirements Specification
-3.1 User Interface <br>
-<p>The app will be named Aisles (subject to change) and will be for iOS devices. Once opened, the user will be presented with the app's launch page. Once the app is initialized, the screen displayed will be a search bar, prompting the user to search for a grocery item. If it is the first time the app has been opened, the user will be guided through to demonstrate how the app functions. </p> 
-<br>
-3.1.1 User Experience <br>
-<p>A first-time user of the mobile application should see the Demo page when he/she opens the application. If the user is not a first-time user, he/she should be able to see the search page directly when the application is opened and can search for any grocery item he/she wishes to search. Once the user searches for a specific item he/she is looking for the application should direct the user to the page where he/she can see different grocery stores that carry the same item the user is looking for. Then the user can click on different stores to compare prices to see which store has the best price for that particular item. If the user clicks on a particular store the application should direct him/her to page that has the stores address. If the user clicks on the address the application should take him/her to the GPS. The app will be responsive and user friendly.</p> 
-3.1.2 Hardware interfaces <br>
-<p>This mobile application does not require any hardware, so everything will be software based.</p>
-3.1.3 Software interfaces <br>
-<p>The mobile application communicates with the GPS application to get the location of the store, if the user wants to know the address and location of a particular store and the application will also communicate with the database in order to get the pricing for the items from different stores.</p>
-3.2 Functional Requirements <br>
-<ul> 3.2.1 The application will provide a demo page for the user upon first launch and will be guided with an example search </ul>
-<ul> 3.2.2 The user will be prompted to enter their location. There are multiple options including by; GPS, Zip, City, or Address. </ul>
-<ul> 3.2.3 The application will allow users to search for any grocery in the app's search bar. In addition, he/she will have multiple search options such as; searching by location, brand, type, local or chain store, and quantity. </ul>
-<ul> 3.2.4 Upon searching, the application will display the relevant results in a list-view format. The user will be able to apply filters such as by price, distance from user's location, brand and preferred store. </ul>
-<ul> <ul> 3.2.4.1 The item will also display if the current item is in stock. As well as if it has a current deal going on. </ul> </ul>
-<ul> 3.2.5 The application will also allow the user to switch from list-view to map-view. This will display the results in a map with a pin to indicate store location. </ul>
-<ul> 3.2.6 The user will be allowed to return to the previous screen at all times. </ul> 
-<ul> Launch Page example ![Launch](https://i.imgur.com/8g8EEWh.png) </br>
-Search Page example ![Home](https://i.imgur.com/BmLmOXZ.png) </ul>
 
-4.1 Prioritizing<br>
-<p>First, we are going to focus on the design part. Then, we are going to start implementing and coding it. We are going to start with the basic/main app functions; Test it and make sure it works properly, then step by step add features to the app.</p>
+<h1> Aisles Mobile Application and Software </h1>
