@@ -19,6 +19,7 @@
 <ul> 3.2.6 The user will be allowed to return to the previous screen at all times. </ul> 
 <ul> Launch Page example ![Launch](https://i.imgur.com/8g8EEWh.png) </br>
 Search Page example ![Home](https://i.imgur.com/BmLmOXZ.png) </ul>
+Lucid Chart (https://www.lucidchart.com/documents/view/fdf886b3-734e-402f-9974-709ecbcb7ed1/vEzpy~vmMitj)
 
 4.1 Prioritizing<br>
 <p>First, we are going to focus on the design part. Then, we are going to start implementing and coding it. We are going to start with the basic/main app functions; Test it and make sure it works properly, then step by step add features to the app.</p>
