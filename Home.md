@@ -1,4 +1,4 @@
 # Welcome to the CSCI 150 Project Wiki!
-## Specific Requirements Specification
+<h2>Specific Requirements Specification</h2>
 
-<h1> Aisles Mobile Application and Software </h1>
+<h3> Aisles Mobile Application and Software </h3>
