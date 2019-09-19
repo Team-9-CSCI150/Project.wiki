@@ -75,12 +75,12 @@ This gives a description and overview of everything that is in this SRS document
 
 1.1	Purpose
 
-The purpose of this document is a detailed description of the requirements for “ “ app.  This document will show the purpose and complete process to get to the finish app.  It will show the details that the team showed to produce the finished app.
+The purpose of this document is a detailed description of the requirements for Aisles app.  This document will show the purpose and complete process to get to the finish app.  It will show the details that the team showed to produce the finished app.
 
 
 1.2	Scope
 
-The “ “ is an app that will determine the lowest price for a grocery item by searching the web and showing all the possible stores.  The items will be displayed by lowest price and also how close the item is from the user.  The app will “most likely” have access to companies websites and based on their price the item will show to the user.
+The Aisles is an app that will determine the lowest price for a grocery item by searching the web and showing all the possible stores.  The items will be displayed by lowest price and also how close the item is from the user.  The app will “most likely” have access to companies websites and based on their price the item will show to the user.
 
 1.3	Definitions, acronyms, and abbreviations
 
