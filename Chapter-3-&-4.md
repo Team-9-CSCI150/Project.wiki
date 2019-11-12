@@ -16,13 +16,26 @@
 <strong> ID:FR1 </strong><br>
 TITLE: Download Mobile App<br> DESC: The user will be able to download the application on Google's Play store. The application will be free.<br> RAT: For user to download app.<br> DEP: None </span>
 
-<h4> 3.2.1.2 Functional Requirement 1.2</h4>
+<span> <h4> 3.2.1.2 Functional Requirement 1.2</h4>
 <strong> ID:FR2 </strong><br>
-<span> TITLE: Launch Mobile App<br> DESC:  3.2.1 The application will provide a demo page for the user upon first launch and will be guided with an example search. <br> RAT: In order to view how the app will work<br> DEP: FR1</span>
+TITLE: Launch Mobile App<br> DESC: The application will provide a demo page for the user upon first launch and the user will be guided with an example search. <br> RAT: In order to view how the app will work<br> DEP: FR1</span>
 
-<ul> 3.2.2 The user will be prompted to enter their location. There are multiple options including by; GPS, Zip, City, or Address. </ul>
-<ul> 3.2.3 The application will allow users to search for any grocery in the app's search bar. In addition, he/she will have multiple search options such as; searching by location, brand, type, local or chain store, and quantity. </ul>
-<ul> 3.2.4 Upon searching, the application will display the relevant results in a list-view format. The user will be able to apply filters such as by price, distance from user's location, brand and preferred store. </ul>
+<span> <h4> 3.2.1.3 Functional Requirement 1.3</h4>
+<strong> ID:FR3 </strong><br>
+TITLE: Mobile Application - Input Location <br> The user will be prompted to enter their location. There will be multiple options including by; GPS, Zip, City, or Address. <br> RAT: In order for the user to search for stores near the user<br> DEP: FR1</span>
+
+<span> <h4> 3.2.1.4 Functional Requirement 1.4</h4>
+<strong> ID:FR4 </strong><br>
+TITLE: Mobile Application - Search <br> The application will allow users to search for any grocery in the app's search bar. In addition, he/she will have multiple search options such as searching by location, brand, type, local or chain store, and quantity.<br> RAT: In order for the user to search for a grocery item and compare prices easily.<br> DEP: FR1</span>
+
+<span> <h4> 3.2.1.5 Functional Requirement 1.5</h4>
+<strong> ID:FR5 </strong><br>
+TITLE: Mobile Application - Search Results <br> Upon searching, the application will display the relevant results in a list-view format. The user will be able to apply filters again such as by price, distance from user's location, brand and preferred store. Only the most relevant results will be shown and the user can indicate how many they want shown. Possible information that can be shown includes but is not limited to: Price, Quantity, Description, Image, and distance in Miles from the user's current location. <br> RAT: In order for the user to receive their search output<br> DEP: FR4</span>
+
+<span> <h4> 3.2.1.6 Functional Requirement 1.6</h4>
+<strong> ID:FR6 </strong><br>
+TITLE: Mobile Application - Search Results (Further Information) <br> DESC: The User will also be able to see if the current item is in stock. By default, the item will be in stock unless it says otherwise. If the user wants further information, they will have a direct link to the item on the stores website. <br> RAT: In order to see more detail about the item that the user searched for. <br> DEP: FR4, FR5</span>
+
 <ul> <ul> 3.2.4.1 The item will also display if the current item is in stock. As well as if it has a current deal going on. </ul> </ul>
 <ul> 3.2.5 The application will also allow the user to switch from list-view to map-view. This will display the results in a map with a pin to indicate store location. </ul>
 <ul> 3.2.6 The user will be allowed to return to the previous screen at all times. </ul> </br>
