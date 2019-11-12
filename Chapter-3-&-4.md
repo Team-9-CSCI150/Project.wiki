@@ -9,8 +9,17 @@
 <p>This mobile application does not require any hardware, so everything will be software based.</p>
 <h2> 3.1.3 Software interfaces </h2> <br>
 <p>The mobile application communicates with the GPS application to get the location of the store, if the user wants to know the address and location of a particular store and the application will also communicate with the database in order to get the pricing for the items from different stores.</p>
-<h2> 3.2 Functional Requirements </h2> <br>
-<ul> 3.2.1 The application will provide a demo page for the user upon first launch and will be guided with an example search </ul>
+<h2> 3.2 Functional Requirements </h2>
+<h4> 3.2.1 User Class 1 - The User </h4>
+
+<span> <h4> 3.2.1.1 Functional Requirement 1.1</h4>
+<strong> ID:FR1 </strong><br>
+TITLE: Download Mobile App<br> DESC: The user will be able to download the application on Google's Play store. The application will be free.<br> RAT: For user to download app.<br> DEP: None </span>
+
+<h4> 3.2.1.2 Functional Requirement 1.2</h4>
+<strong> ID:FR2 </strong><br>
+<span> TITLE: Launch Mobile App<br> DESC:  3.2.1 The application will provide a demo page for the user upon first launch and will be guided with an example search. <br> RAT: In order to view how the app will work<br> DEP: FR1</span>
+
 <ul> 3.2.2 The user will be prompted to enter their location. There are multiple options including by; GPS, Zip, City, or Address. </ul>
 <ul> 3.2.3 The application will allow users to search for any grocery in the app's search bar. In addition, he/she will have multiple search options such as; searching by location, brand, type, local or chain store, and quantity. </ul>
 <ul> 3.2.4 Upon searching, the application will display the relevant results in a list-view format. The user will be able to apply filters such as by price, distance from user's location, brand and preferred store. </ul>
