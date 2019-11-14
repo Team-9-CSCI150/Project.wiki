@@ -1,4 +1,5 @@
 <h1> Lucid Chart Temp Page </h1>
-<p> Temporary Page for Lucid Chart </p>
+<h3> WireFrame for Aisles App </h3>
+<p> The app will be an Android App. In future scope, it will be available on multiple platforms. </p>
 <br>
-<link>https://www.lucidchart.com/documents/view/fdf886b3-734e-402f-9974-709ecbcb7ed1/vEzpy~vmMitj </link>
+<img src="https://i.imgur.com/sL4YYJ6.png?1" alt="Wrong">
