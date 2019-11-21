@@ -1,0 +1,1 @@
+https://www.lucidchart.com/documents/edit/0e558c82-306f-47df-b826-f9b2a53df522/0_0?shared=true&existing=1&token=cf39b37456fadf2d947e4bd209fe5e6434e33a5e-eml%3Dfgprecia%2540mail.fresnostate.edu%26ts%3D1569969422052%26uid%3D135918852&docId=0e558c82-306f-47df-b826-f9b2a53df522
