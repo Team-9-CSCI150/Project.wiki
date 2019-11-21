@@ -6,6 +6,7 @@
  <li><a href="https://github.com/Team-9-CSCI150/Project/wiki/Chapter-1">Chapter 1 - Introduction </a> </li>
  <li><a href="https://github.com/Team-9-CSCI150/Project/wiki/Chapter-2">Chapter 2 - Overall Description </a> </li>
  <li><a href="https://github.com/Team-9-CSCI150/Project/wiki/Chapter-3-&-4">Chapter 3 & 4 - Specific Requirements</a> </li>
+ <li><a href="https://github.com/Team-9-CSCI150/Project/wiki/UML-Use-Case-Diagram">Use Case Diagram</a></li>
  <li><a href="https://github.com/Team-9-CSCI150/Project/wiki/Wire-Frame-(Lucid-Chart)">WireFrame </a> </li>
 </ul>
 
